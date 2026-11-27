@@ -73,6 +73,6 @@
 
 ## Как запускать
 
-Лабы 2–5 работают на признаках, извлечённых в лабе 1: положите файлы `X_mfcc.npy`, `y_labels.npy`, `groups.npy`, `X_ext.npy`, `Xr.npy`, `yr.npy`, `groups_r.npy`, `Xr_age_partial.npy` (вкладка Output Kaggle-ноутбука лабы 1) в папку `data/` и запустите notebooks из папки `notebooks/` (нужны numpy, pandas, scikit-learn, matplotlib, seaborn).
+Лабы 2–5 работают на признаках, извлечённых в лабе 1. Notebook лабы 1 — это `notebooks/01_knn.ipynb`, он запускается на Kaggle: [kaggle.com/code/happ1s/mai-aiframeworks-1](https://www.kaggle.com/code/happ1s/mai-aiframeworks-1). После прогона на вкладке Output появляются файлы `X_mfcc.npy`, `y_labels.npy`, `groups.npy`, `X_ext.npy`, `Xr.npy`, `yr.npy`, `groups_r.npy`, `Xr_age_partial.npy` — положите их в папку `data/` и запустите notebooks из папки `notebooks/` (нужны numpy, pandas, scikit-learn, matplotlib, seaborn).
 
 Notebook лабы 1 написан для Kaggle: классификации нужен датасет `sigireddybalasai/dusha-datasetcrowd`, регрессии — датасет Common Voice RU с метаданными (`validated.tsv` и клипы), добавленный в ноутбук через Add Data. Зависимости: numpy, pandas, librosa, scikit-learn, matplotlib, seaborn, tqdm.
