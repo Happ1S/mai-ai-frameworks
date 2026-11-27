@@ -1,0 +1,58 @@
+{
+  "clf": {
+    "random_baseline": {
+      "accuracy": 0.5092592592592593,
+      "macro_f1": 0.5381965097239346
+    },
+    "honest_baseline": {
+      "accuracy": 0.45588235294117646,
+      "macro_f1": 0.4829285865468739
+    },
+    "improved_sklearn": {
+      "accuracy": 0.4757551669316375,
+      "macro_f1": 0.5136568829746034
+    },
+    "improved_own": {
+      "accuracy": 0.4594594594594595,
+      "macro_f1": 0.49201498983871306
+    }
+  },
+  "reg": {
+    "random_baseline": {
+      "MAE": 6.45719460992669,
+      "RMSE": 8.141734147818559,
+      "R2": 0.38037653224093293
+    },
+    "honest_baseline": {
+      "MAE": 8.779680507246585,
+      "RMSE": 10.740442722490837,
+      "R2": -0.20047935949959964
+    },
+    "improved_sklearn": {
+      "MAE": 8.779365667739004,
+      "RMSE": 10.739980284408869,
+      "R2": -0.2003677162332665
+    },
+    "improved_own": {
+      "MAE": 8.780874706919041,
+      "RMSE": 10.740968425694346,
+      "R2": -0.20057593874033547
+    }
+  },
+  "clf_best_config": {
+    "features": "extended (112)",
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "n_estimators": 300
+  },
+  "reg_best_config": {
+    "features": "MFCC",
+    "loss": "squared_error",
+    "n_estimators": 100,
+    "max_depth": 3,
+    "clip": [
+      15,
+      65
+    ]
+  }
+}

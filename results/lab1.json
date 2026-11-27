@@ -1,0 +1,55 @@
+{
+  "clf": {
+    "random_baseline": {
+      "accuracy": 0.501481,
+      "macro_f1": 0.537707
+    },
+    "honest_baseline": {
+      "accuracy": 0.373211,
+      "macro_f1": 0.414962
+    },
+    "improved_sklearn": {
+      "accuracy": 0.419714,
+      "macro_f1": 0.455465
+    },
+    "improved_own": {
+      "accuracy": 0.419714,
+      "macro_f1": 0.455465
+    }
+  },
+  "reg": {
+    "random_baseline": {
+      "MAE": 3.028333,
+      "RMSE": 5.799713,
+      "R2": 0.685582
+    },
+    "honest_baseline": {
+      "MAE": 13.03914,
+      "RMSE": null,
+      "R2": -1.148469
+    },
+    "improved_sklearn": {
+      "MAE": 9.223344,
+      "RMSE": null,
+      "R2": -0.251267
+    },
+    "improved_own": {
+      "MAE": 9.227,
+      "RMSE": null,
+      "R2": -0.247
+    }
+  },
+  "clf_best_config": {
+    "features": "extended (112)",
+    "n_neighbors": 31,
+    "weights": "uniform",
+    "metric": "euclidean"
+  },
+  "reg_best_config": {
+    "features": "age9",
+    "n_neighbors": 51,
+    "weights": "distance",
+    "metric": "euclidean"
+  },
+  "note": "Метрики восстановлены из выводов notebooks/01_knn.ipynb (лаба 1 выполнялась на Kaggle). RMSE для честных сплитов в notebook не печатался, поэтому null. Оценка классификации — единичный честный сплит, регрессии improved — GroupKFold(5)."
+}

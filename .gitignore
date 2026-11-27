@@ -7,3 +7,4 @@ data/
 __pycache__/
 .venv/
 .DS_Store
+results/.lab5_cache*
